@@ -9,9 +9,11 @@ You can find out about our
 - Guides for Getting Started[1], Finding Tutorials, and links to relevant resources on the Web
 - A collection of playbooks for Field Techs on how to prepare and configure the platforms we support or are intending to support
 
-[1]: Definitely start here with the [README.md file](https://github.com/promptneurons/cloud-chamber) for `cloud-chamber` for a platform overview at the single physical box level. 
-
 and of course file issues or PRs.
+
+[1]: Definitely start here with the [README.md file](https://github.com/promptneurons/cloud-chamber) for `cloud-chamber` for a platform overview, at the single physical box level. 
+
+
 
 The main reason for `cloud-chamber` is to configure the Prompt Neurons H400 'Retail Box'.  Why do you need such a thing if you are a developer?  Essentially because if you use large repositories of open source software, such as Maven Central or NPMjs registry, you really need someplace to do artifact management, such as with Nexus or JFrog's Artifactory.  If you don't, you risk not being able to do a local software build, in the event of a 'net outage'.  
 
