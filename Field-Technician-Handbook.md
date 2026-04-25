@@ -58,7 +58,7 @@ Take careful note of the coloured icons on the left pane.  You are mostly intere
 
 ## Setup of any Prompt Neurons compliant box, including the H400 `cloud-chamber`
 
-https://github.com/promptneurons/cloud-chamber/blob/master/references/extreme-privacy.md (link broken TBD)
+https://github.com/promptneurons/cloud-chamber/blob/master/references/extreme-privacy.md (link broken TBD, look here for now: https://inteltechniques.com/links.html )
 
 The most important principle at this point is that everything you need to implement 'a feature' (or correct a bug) starts in the Issue Tracker for the repo, which happens to be here:
 
@@ -67,6 +67,8 @@ https://github.com/promptneurons/cloud-chamber/issues
 The feature will be developed there, with all the conversation and context *until* it is prompted, and the prompt should be the last comment at the time the 'feature' is closed in the repo, and moved into 'agentic land' for resolution.  The human-facing feature is closed when there is no more human input.  But this process leaves of handy record of 'what was the human thinking' at that time.
 
 Anyway, this part of the process is under development with this feature: https://github.com/promptneurons/cloud-chamber/issues/21
+
+Getting Started with Security: https://inteltechniques.com/data/10DaySecurity.pdf
 
 ## Setup Instructions for a Private Developer Build on Windows 11
 
