@@ -46,6 +46,16 @@ https://dev.azure.com/clearmeasurelabs/_git/Onion-DevOps-Architecture?path=/.NET
 
 Take careful note of the coloured icons on the left pane.  You are mostly interested in the Git Repository (red), the Pipelines (blue), and with some caveats below the Test Plans (a purple 'lab test tube' icon -- probably not visible yet), and Artifacts (more of a magenta colour).
 
+## Setup of any Prompt Neurons compliant box, including the H400 `cloud-chamber`
+
+https://github.com/promptneurons/cloud-chamber/blob/master/references/extreme-privacy.md (link broken TBD)
+
+The most important principle at this point is that everything you need to implement 'a feature' (or correct a bug) starts in the Issue Tracker for the repo, which happens to be here:
+
+https://github.com/promptneurons/cloud-chamber/issues
+
+The feature will be developed there, with all the conversation and context *until* it is prompted, and the prompt should be the last comment at the time the 'feature' is closed in the repo, and moved into 'agentic land' for resolution.  The human-facing feature is closed when there is no more human input.  But this process leaves of handy record of 'what was the human thinking' at that time.
+
 ## Setup Instructions for a Private Developer Build on Windows 11
 
 https://github.com/promptneurons/cloud-chamber/wiki/Windows-11-Developer-Worstation-Installation-and-configuration
