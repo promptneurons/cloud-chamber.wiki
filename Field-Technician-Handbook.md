@@ -56,6 +56,8 @@ https://github.com/promptneurons/cloud-chamber/issues
 
 The feature will be developed there, with all the conversation and context *until* it is prompted, and the prompt should be the last comment at the time the 'feature' is closed in the repo, and moved into 'agentic land' for resolution.  The human-facing feature is closed when there is no more human input.  But this process leaves of handy record of 'what was the human thinking' at that time.
 
+Anyway, this part of the process is under development with this feature: https://github.com/promptneurons/cloud-chamber/issues/21
+
 ## Setup Instructions for a Private Developer Build on Windows 11
 
 https://github.com/promptneurons/cloud-chamber/wiki/Windows-11-Developer-Worstation-Installation-and-configuration
