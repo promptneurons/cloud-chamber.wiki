@@ -36,6 +36,10 @@ NOTE: Engineering standards baselined Sprint 26042 / at baseline 240849TAPR26
 
 ## DevSecOps Engineering Standards
 
+Notice particularly the following comprehensive checklist:
+
+https://microsoft.github.io/code-with-engineering-playbook/engineering-fundamentals-checklist/
+
 Leaving aside the 'Developer' part of the process, which may be entirely handled by your coding agent, or you might just have your own preferred process, IDE, tooling, languages you like, SaaS services you use etc. -- we basically follow a version of this process, which comes with a book from Apress.  It is dotnet-centric and Azure centric, and we modify it for other platforms and languages.
 
 https://dev.azure.com/clearmeasurelabs/Onion-DevOps-Architecture
