@@ -4,7 +4,7 @@ Instructions for windows devstation go here.
 
 2. In actual practice, we have numerous variances from the baseline documentation above.
 
-Baseline testing is noted in PN ticketing systems as either a DTG (right now 242237TAPR26 for this baseline ;) ) or else as a MANTIS number, which refers to the ticketing system that contains a work order for an actual installation or test, when conducted by a human.  Our current release of MacOS 26.1 is at baseline MANTIS-69.  The Windows 11 installation has *not* yet been baselined or tested.
+Baseline testing is noted in PN ticketing systems as either a DTG (right now 242237TAPR26 for this baseline ;) ) or else as a MANTIS number, which refers to the ticketing system that contains a work order for an actual installation or test, when conducted by a human.  Our current release of MacOS 26.1 is at baseline MANTIS-69.  The Windows 11 installation has *not* yet been baselined or tested, and thus does not have a MANTIS baseline ticket yet.
 
 This stage of 'normalizing' across operating systems, 'distros', and packaging systems, uses our portability library called Yurt.  This is a very small set of scripts that center around an 'environment' directory located by the variable `YURT_ENV_DIR`.  The scripts are bash for most installations, including on Windows WSL, or even MSYS2, but for stock Windows 11 there are `windows powershell` equivalents.  Not that `windows powershell` and `powershell` are (confusingly) two *different* Microsoft products.  Windows Powershell is not the same as the powershell programme used in Azure Cloud Shell, as an example.  Powershell *without* the Windows bit potentially runs in bash, as `pwsh`.  
 
