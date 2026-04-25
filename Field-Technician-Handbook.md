@@ -34,6 +34,14 @@ Leaving aside the 'Developer' part of the process, which may be entirely handled
 
 https://dev.azure.com/clearmeasurelabs/Onion-DevOps-Architecture
 
+You will clone an existing Azure DevOps project -- but if you've never used Azure DevOps before (from here on, AzDO or ADO), take some time to explore the above link.
 
+Now for the nitty gritty:  
+
+The code repo is here: https://dev.azure.com/clearmeasurelabs/_git/Onion-DevOps-Architecture
+
+and you will want to download this PDF guide with instructions on 'how to set up a demo'
+
+https://dev.azure.com/clearmeasurelabs/_git/Onion-DevOps-Architecture?path=/.NET%20DevOps%20for%20Azure%20-%20TOC.pdf&version=GBmaster
 
 
