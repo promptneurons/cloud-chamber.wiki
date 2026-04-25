@@ -26,7 +26,13 @@ So you have the documentation -- where do you get the Azure DevOps environment? 
 
 ## Product Development Engineering Standards
 
-This are mostly for software (product) developers, but for Prompt Neurons, LLC they are here:  LINK
+This are mostly for software (product) developers, but for Prompt Neurons, LLC they are here, in the sense that our standards are DELTAs from these:
+
+https://microsoft.github.io/code-with-engineering-playbook/
+
+See also this blog: https://devblogs.microsoft.com/ise
+
+NOTE: Engineering standards baselined Sprint 26042 / at baseline 240849TAPR26
 
 ## DevSecOps Engineering Standards
 
