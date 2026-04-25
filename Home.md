@@ -1,6 +1,6 @@
 Welcome to the cloud-chamber wiki!
 
-If you are here, it is probably because you are a developer, so you know what github is, and are looking for information about Prompt Neurons repositories.  Welcome.  This is the primary human readable documentation.  Our various repos and other documentation should all be linked here
+If you are here, it is probably because you are a developer, so you know what github is, and are looking for information about Prompt Neurons repositories, and specifically the 'Prompt Neurons H400 Retail Box' which is code-named 'Cloud Chamber'.  Welcome.  This is the primary human readable documentation.  Our various repos and other documentation should all be linked here
 
 You can find out about our
 
