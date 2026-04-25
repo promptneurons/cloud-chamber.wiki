@@ -48,6 +48,10 @@ Take careful note of the coloured icons on the left pane.  You are mostly intere
 
 ## Setup Instructions for a Private Developer Build on Windows 11
 
+https://github.com/promptneurons/cloud-chamber/wiki/Windows-11-Developer-Worstation-Installation-and-configuration
+
+
+
 ## Setup Instructions for your CI/CD build assuming you have created or have access to an Azure DevOps project
 
 
