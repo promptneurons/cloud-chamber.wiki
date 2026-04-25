@@ -22,6 +22,8 @@ If you are wondering about the physics terms, the Cloud Chamber manifests the Pi
 
 The first step in a typical (Amazon is famous for this but it is used elsewhere) Software Development process, is to 'start with the end user documentation'.  In creating Agentic AI, this is still true.  We 'start with documentation' -- often markdown notes in an Obsidian Vault, or just some text pasted as a prompt for a coding agent.  We have tried to gather that text -- specifications, engineering instructions, prompts for this or that coding agent -- in THIS ONE PROJECT.  That is, the installers (`install.md`) files are here.  Instructions for getting your coding agents set up to cooperate are here, and so forth.  
 
+NOTE: adding the `install.md` file collection is part of this feature: https://github.com/promptneurons/cloud-chamber/issues/2
+
 So you have the documentation -- where do you get the Azure DevOps environment?  Well, if you are a Prompt Neurons employee or intern, you are assigned one.  But otherwise you can get a free one using a template process under Azure DevOps below.
 
 ## Product Development Engineering Standards
