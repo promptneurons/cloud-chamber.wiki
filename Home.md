@@ -72,9 +72,9 @@ https://github.com/promptneurons/cloud-chamber/blob/master/config/packages/macos
 
 #### Windows 11
 
-Note: Windows 11 is expected to be developer quality, so able to support Hyper-V, Docker Desktop, WSL, etc.  However the `pn-desktop` software [1] (which is just an ElectronJS application) can run on pretty much any reasonable and recent Windows system.
+Note: Windows 11 is expected to be developer quality, so able to support Hyper-V, Docker Desktop, WSL, etc.  However the `pn-desktop` software [2] (which is just an ElectronJS application) can run on pretty much any reasonable and recent Windows system.
 
-[1]: https://github.com/promptneurons/cloud-chamber/issues/31
+[2]: https://github.com/promptneurons/cloud-chamber/issues/31
 
 Configuration: https://github.com/promptneurons/cloud-chamber/blob/master/config/platforms/windows-11.yaml
 
