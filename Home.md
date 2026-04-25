@@ -21,7 +21,10 @@ The first thing you would probably like to do is set up a Developer Workstation 
 
 - [DevStation Build Guides](target page)
 
-## 
+## Disk Layout and Standard Locations
+
+XDG .local and .config
+where that is on windows
 
 Disk layout - where are c:\Projects c:\Build,  AzDO Build Agent install, ProgramData for choco/boxstarter, installed Powershell modules from Brandon Olin process, Pester to go?
 (this work dates from April 2021 to September 2022)
@@ -38,9 +41,9 @@ show how
 5. including build guides for supported platforms that start with Extreme Privacy
 6. practice yeoman + rush stack + boxstarter/chocolatey yurt 
 
-List location of engineering standards
+## List location of engineering standards
 
-Useful resources
+## Useful resources
 
 simonwillison, gwern etc
 https://devblogs.microsoft.com/ise
@@ -50,9 +53,11 @@ https://mu2ewiki.fnal.gov/wiki/Building_Offline_with_cmake https://mu2e.fnal.gov
 https://github.com/Mu2e/Tutorial
 https://mu2ewiki.fnal.gov/wiki/Spack
 
+## Specific Platforms
+
 Installation of java, npm/nodejs/nvm, uv and miniconda3 for python
 relation to Nexus on Mini Mac.
 
-describe Authentik SSO configuration and setup
+## Authentication and Access
 
-Basically we want to get to the OCB browser demo on windows for pn-desktop
+describe Authentik SSO configuration and setup
