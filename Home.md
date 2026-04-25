@@ -47,7 +47,7 @@ show how
 
 ## List location of engineering standards
 
-## Useful resources
+## Useful resources for Field Techs
 
 simonwillison, gwern etc
 https://devblogs.microsoft.com/ise
@@ -61,6 +61,28 @@ https://mu2ewiki.fnal.gov/wiki/Spack
 
 Installation of java, npm/nodejs/nvm, uv and miniconda3 for python
 relation to Nexus on Mini Mac.
+
+> This section lists documentation (.md files) within the `cloud-chamber` repo.
+
+### Platforms
+
+#### MacOS 26.1
+
+https://github.com/promptneurons/cloud-chamber/blob/master/config/platforms/macos-26.1.yaml
+
+https://github.com/promptneurons/cloud-chamber/blob/master/config/packages/macos-core.md
+
+#### Windows 11
+
+Note: Windows 11 is expected to be developer quality, so able to support Hyper-V, Docker Desktop, WSL, etc.  However the `pn-desktop` software (which is just an ElectronJS application) can run on pretty much any reasonable and recent Windows system.
+
+https://github.com/promptneurons/cloud-chamber/blob/master/config/platforms/windows-11.yaml
+
+### Packages
+
+https://github.com/promptneurons/cloud-chamber/blob/master/config/packages/java.md
+
+
 
 ## Authentication and Access
 
