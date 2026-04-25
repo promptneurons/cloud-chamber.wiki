@@ -3,6 +3,9 @@
 ## Jeffrey Emanual Integrations
 
 - JSM for https://jeffreys-skills.md/
+- Beads and `bv` Beads Viewer
+- Agent Mail
+- ACFS
 
 ## Installers
 
