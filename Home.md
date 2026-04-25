@@ -87,3 +87,12 @@ Configuration: https://github.com/promptneurons/cloud-chamber/blob/master/config
 ## Authentication and Access
 
 describe Authentik SSO configuration and setup
+
+## Page Status
+
+TODO: https://github.com/promptneurons/cloud-chamber/issues/33
+
+
+---
+
+**Version**: 1.0.0 | **Sprint**: 26043 | **Release**: 2026-04-24
