@@ -54,3 +54,7 @@ https://github.com/promptneurons/cloud-chamber/wiki/Windows-11-Developer-Worstat
 
 https://github.com/promptneurons/cloud-chamber/wiki/Windows-11-Build-Guide
 
+See also:
+
+https://github.com/promptneurons/cloud-chamber/wiki/MacOS-26.1-(Tahoe)-Build-Guide
+
