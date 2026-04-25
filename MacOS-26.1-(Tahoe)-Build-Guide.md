@@ -6,3 +6,9 @@ Goes here
 
 https://inteltechniques.com/blog/2026/01/05/macos-26-settings/
 
+3. In actual practice, we have numerous variances from the baseline documentation above.
+
+Baseline testing is noted in PN ticketing systems as either a DTG (right now 242237TAPR26 for this baseline ;) ) or else as a MANTIS number, which refers to the ticketing system that contains a work order for an actual installation or test, when conducted by a human.  Our current release is at baseline MANTIS-69.
+
+
+
