@@ -6,8 +6,10 @@ You can find out about our
 
 - Engineering Standards and Software
 - [Product Catalog](https://github.com/promptneurons/cloud-chamber/wiki/Product-Catalog) and Product Roadmaps
-- Guides for Getting Started, Finding Tutorials, and links to relevant resources on the Web
+- Guides for Getting Started[1], Finding Tutorials, and links to relevant resources on the Web
 - A collection of playbooks for Field Techs on how to prepare and configure the platforms we support or are intending to support
+
+[1]: Definitely start here with the [README.md file](https://github.com/promptneurons/cloud-chamber) for `cloud-chamber` for a platform overview at the single physical box level. 
 
 and of course file issues or PRs.
 
