@@ -42,6 +42,14 @@ The code repo is here: https://dev.azure.com/clearmeasurelabs/_git/Onion-DevOps-
 
 and you will want to download this PDF guide with instructions on 'how to set up a demo'
 
-https://dev.azure.com/clearmeasurelabs/_git/Onion-DevOps-Architecture?path=/.NET%20DevOps%20for%20Azure%20-%20TOC.pdf&version=GBmaster
+https://dev.azure.com/clearmeasurelabs/_git/Onion-DevOps-Architecture?path=/.NET%20DevOps%20for%20Azure%20-%20TOC.pdf&version=GBmaster (click the 'Download' link to download the PDF when you get there).
+
+Take careful note of the coloured icons on the left pane.  You are mostly interested in the Git Repository (red), the Pipelines (blue), and with some caveats below the Test Plans (a purple 'lab test tube' icon -- probably not visible yet), and Artifacts (more of a magenta colour).
+
+## Setup Instructions for a Private Developer Build on Windows 11
+
+## Setup Instructions for your CI/CD build assuming you have created or have access to an Azure DevOps project
+
+
 
 
