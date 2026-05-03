@@ -47,12 +47,18 @@ show how
 
 ## Useful resources for Field Techs
 
-simonwillison, gwern etc
+Influencers to follow: [simonwillison](https://simonwillison.net/), [gwern](https://gwern.net/scaling-hypothesis) etc - full list needed
+
 https://devblogs.microsoft.com/ise
+
 https://microsoft.github.io/code-with-engineering-playbook/
+
 https://spack-tutorial.readthedocs.io/en/latest/tutorial_basics.html
+
 https://mu2ewiki.fnal.gov/wiki/Building_Offline_with_cmake https://mu2e.fnal.gov/
+
 https://github.com/Mu2e/Tutorial
+
 https://mu2ewiki.fnal.gov/wiki/Spack
 
 ## Specific Platforms
